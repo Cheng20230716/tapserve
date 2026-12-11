@@ -1,0 +1,26 @@
+{
+  "multi_image": {
+    "count": 184,
+    "rate": {"numerator": 23, "denominator": 75},
+    "weight": {"numerator": 184, "denominator": 1021},
+    "text": 1021,
+    "images": [341, 340, 340, 340, 340, 340, 340, 340, 340],
+    "out": 164
+  },
+  "one_image": {
+    "count": 484,
+    "rate": {"numerator": 121, "denominator": 150},
+    "weight": {"numerator": 484, "denominator": 1021},
+    "text": 563,
+    "images": [576],
+    "out": 109
+  },
+  "text": {
+    "count": 353,
+    "rate": {"numerator": 353, "denominator": 600},
+    "weight": {"numerator": 353, "denominator": 1021},
+    "text": 649,
+    "images": [],
+    "out": 70
+  }
+}
